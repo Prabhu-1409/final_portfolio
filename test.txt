@@ -1,0 +1,310 @@
+ --- experience    
+     <div class="lg:flex lg:flex-col lg:gap-y-1">
+                    <span>
+                      <span style="color: #D4D4D4;" class="lg:ml-2">{</span>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">position</p><span>:</span><span style="color: #569CD6;">"Software Developer",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">startDate</p><span>:</span><span style="color: #569CD6;">"2024-07-15",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">endDate</p><span>:</span><span style="color: #569CD6;">"Present",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">company</p><span>:</span><span style="color: #569CD6;">"Winspire Tech Private Limited",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">location</p><span>:</span><span style="color: #569CD6;">"Bangalore, Karnataka",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;<p style="color: #A31515;">responsibilities</p><span>:</span>
+  <ul class="lg:w-200 lg:flex lg:flex-col lg:gap-y-4">
+    <li>[</li>
+    <li style="color: #569CD6;">"--> Led the development of an Applicant Tracking System, working on both frontend (React.js) and backend (Node.js). 
+    Utilized Docker for containerization and implemented GitHub CI/CD pipelines for streamlined deployments.",</li>
+    <li>
+    <li style="color: #569CD6;">"--> Created APIs for a mobile application using Laravel, enabling seamless integration and functionality across platforms.",</li>
+    <li style="color: #569CD6;">"--> Developed a Supply Chain Management mobile application using React Native, delivering a user-friendly and efficient solution for managing logistics.",</li>
+    <li style="color: #569CD6;">"--> Built a Matrimony application in React Native, focusing on user preferences and profile management for enhanced customer satisfaction.",</li>
+    <li style="color: #569CD6;">"--> Designed and developed a website for an E-Vehicle platform, implementing React.js and other modern tools to ensure an engaging and responsive user experience."</li>
+    <li>]</li>
+    </ul>
+</div>
+ <span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+
+                    </span>
+                    </div>
+
+--- experience
+
+---education
+
+<div class="lg:flex lg:flex-col lg:gap-y-1">
+                    <span>
+                      <span style="color: #D4D4D4;" class="lg:ml-2">{</span>    
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">education</p><span>:</span><span>[</span>
+</div>
+   &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">level</p><span>:</span><span style="color: #569CD6;">"UG",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">degree</p><span>:</span><span style="color: #569CD6;">"Bachelor Of Engineering",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">field</p><span>:</span><span style="color: #569CD6;">"Computer Science and Engineering",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">year</p><span>:</span><span style="color: #569CD6;">"2020 - 2024",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">institution</p><span>:</span><span style="color: #569CD6;">"Adhiyamaan College of Engineering",</span>
+</div>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span>
+ </br>   
+  &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">level</p><span>:</span><span style="color: #569CD6;">"High School",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">year</p><span>:</span><span style="color: #569CD6;">"2018 - 2020",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">institution</p><span>:</span><span style="color: #569CD6;">"Wisdom Matriculation Higher Secondary School",</span>
+</div>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span>   
+ </br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">level</p><span>:</span><span style="color: #569CD6;">"Secondary Schooling",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">year</p><span>:</span><span style="color: #569CD6;">"2017 - 2018",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">institution</p><span>:</span><span style="color: #569CD6;">"Wisdom Matriculation Higher Secondary School",</span>
+</div>
+  &nbsp;&nbsp;  &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">}</span>   
+</br>
+&nbsp;&nbsp;  &nbsp;&nbsp; <span>]</span>
+</br>
+ <span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+
+                    </span>
+                    </div>
+            
+--education
+
+--skills
+ <div class="lg:flex lg:flex-col lg:gap-y-1">
+                    <span>
+                      <span style="color: #D4D4D4;" class="lg:ml-2">{</span>    
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">skills</p><span>:</span><span>{</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Programming Languages</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Java"</span>
+  <span style="color: #569CD6;">"C"</span>
+  <span style="color: #569CD6;">"React.js"</span>
+  <span style="color: #569CD6;">"React Native"</span>
+ <span style="color: #569CD6;">"Flutter"</span>
+  <span style="color: #569CD6;">"Laravel"</span>
+  <span style="color: #569CD6;">"Redux Toolkit"</span>
+  <span style="color: #569CD6;">"RTK Query"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Cloud Services</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"AWS EC2"</span>
+  <span style="color: #569CD6;">"SES"</span>
+  <span style="color: #569CD6;">"Pinpoint"</span>
+  <span style="color: #569CD6;">"NGINX (Reverse Proxy)"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">DevOps</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Docker"</span>
+  <span style="color: #569CD6;">"GitHub CI/CD Pipeline"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+  <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Database</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"MySQL"</span>
+  <span style="color: #569CD6;">"MongoDB"</span>
+   <span style="color: #569CD6;">"Firebase"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+  <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Version Control</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Git"</span>
+  <span style="color: #569CD6;">"GitHub"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+   <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Core Competencies</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Data Structures and Algorithms"</span>
+  <span style="color: #569CD6;">"Automation Testing (Detox)"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+   <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Generative AI</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Stable Diffusion"</span>
+  <span style="color: #569CD6;">"Conditional Generative Adversarial Network (cGAN)"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+   <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Object Detection Model</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"You Only Look Once v5 (YOLOv5)"</span>
+</div>
+  &nbsp;&nbsp;<span>],</span>
+</br>
+ &nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+ </br>
+ <span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+                    </span>
+                    </div>
+
+
+-skills
+
+            
+---project
+   <div class="lg:flex lg:flex-col lg:gap-y-1">
+                    <span>
+                      <span style="color: #D4D4D4;" class="lg:ml-2">{</span>    
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">projects</p><span>:</span><span>[</span>
+</div>
+   &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Applicant Tracking System",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Led the development of an Applicant Tracking System, working on both frontend (React.js) and backend (Node.js). Utilized Docker for containerization and implemented GitHub CI/CD pipelines for streamlined deployments.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span>
+ </br>   
+ 
+   &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Logiglo",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Developed a Supply Chain Management mobile application using React Native, delivering a user-friendly and efficient solution for managing logistics.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"ESK Matrimony",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span>[</span>
+</div>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569CD6">"Created APIs for a mobile application using Laravel, enabling seamless integration and functionality across platforms.",</span>
+</br>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569CD6;">"Built a Matrimony application in React Native, focusing on user preferences and profile management for enhanced customer satisfaction.",</span>
+</br>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<span>]</span>
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span>
+
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Edible and Poisonous Mushroom Classification using Machine Learning",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a web application using Flask to classify mushrooms. It contains feature-based classification and image-based classification.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"E-Commerce application in MERN stack",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built an E-Commerce web application using MongoDB, Express.js, React.js, and Node.js along with JWT authentication, bcrypt hashing, cookies, and session management.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Edible and Poisonous Mushroom Classification using Machine Learning",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a web application using Flask to classify mushrooms. It contains feature-based classification and image-based classification.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Printed Circuit Board and Wood Defect Detection using YOLOv5",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a project that detects defects in printed circuit boards and analyzes PCB components. Also identifies defects in wood using YOLOv5.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+&nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Edible and Poisonous Mushroom Classification using Machine Learning",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a web application using Flask to classify mushrooms. It contains feature-based classification and image-based classification.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Game Database Website",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a project listing games with descriptions and system requirements using Node.js, React.js, and Express.js. Integrated with an API from RapidAPI.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+&nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Movies and TV Shows Mobile Application",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a mobile app providing information about movies and TV shows using React Native and Node.js as the backend server.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+&nbsp;&nbsp; &nbsp;&nbsp;<span>]</span>
+</br>
+ <span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+
+                    </span>
+                    </div>

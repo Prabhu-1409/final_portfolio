@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabhu M S</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+   
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap" rel="stylesheet">
+    <style>
+        .active::after{
+            content: "";
+            width: fit-content;
+            top: 43px;
+            height: 4px;
+            position: absolute;
+            margin: 0;
+            width: 160px;
+            background-color: #e67e22;
+        }
+        .input{
+            /* caret-shape: ; */
+             caret-color: rgb(0, 200, 0);
+        }
+        .disk-animation{
+            animation: disk;
+            animation-duration: 3s;
+            animation-timing-function: linear;
+            animation-iteration-count: 1;
+            animation-fill-mode: forwards;
+        }
+        @keyframes disk {
+            0%{
+                width: 10px;
+                background-color: #555753;
+            }
+            27%{
+                width: 23px;
+                background-color: #555753;
+            }
+            45%{
+                width: 76px;
+                background-color: #555753;
+            }
+            50%{
+                width: 101px;
+                background-color: #555753;
+            }
+            67%{
+                width: 137px;
+                background-color: #555753;
+            }
+            78%{
+                width: 151px;
+                background-color: #555753;
+            }
+            85%{
+                width: 185px;
+                background-color: #555753;
+            }
+            97%{
+                width: 195px;
+                background-color: #555753;
+            }
+            100%{
+                width: 200px;
+                background-color: #555753;
+            }
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+    .side-active:hover{
+        background-color: grey;
+    }
+    .active-link:hover{
+        text-decoration: underline;
+    }
+    .fun{
+        animation: fun;
+        animation-duration: 0.5s;
+        animation-timing-function: ease-in;
+        border:1px solid #113f5f;
+        background-color: #011827;
+    }
+    .fun {
+    animation: fun 5s ease-in forwards;
+}
+
+@keyframes fun {
+    0% {
+        transform: translateX(450px);
+    }
+    30%{
+        transform: translateX(0px);
+    }
+    /* 20% {
+        transform: translateX(200px);
+    }
+    30% {
+        transform: translateX(100px);
+    }
+    50% {
+        transform: translateX(0px);
+    } */
+    /* 100% {
+        transform: translateX(0px);
+    } */
+}
+    </style>
+</head>
+<body style="font-family: Courier Prime;color: #E5ECF5;overflow: hidden;">
+    <div style="background-color: #011827;height: 100vh;margin: 0;padding: 0;width: 100%;" class="max-sm:flex max-sm:flex-row max-sm:items-center max-sm:justify-center sm:flex sm:flex-row sm:items-center sm:justify-center md:flex md:flex-row md:items-center  md:justify-center lg:flex lg:flex-col lg:items-around lg:justify-between"  >
+        <!-- background: linear-gradient(150deg, #021528,#1E5A64,#031629); -->
+<!-- background-color: #011827; -->
+        <header id="header" class="lg:w-full lg:h-12 lg:flex lg:flex-row lg:justify-between max-sm:hidden sm:hidden md:hidden" style=" color: #E5ECF5; border:1px solid #113f5f">
+            <div class="flex flex-row">
+            <div class="h-full lg:w-65 sm:w-55 md:sm-75 flex flex-row items-center justify-start pl-10" style="border-right:1px solid #113f5f">
+                <p style="font-family: Courier Prime;" class="text sm:text-2xl lg:text-sm">_prabhu_m_s</p>
+            </div>
+            <ul class="sm:hidden lg:h-full lg:w-160 lg:flex lg:flex-row lg:items-center lg:justify-center" >
+                <li id="home-menu" class="h-full lg:w-40 flex flex-row justify-center items-center text sm:text-2xl lg:text-sm" style="border-right:1px solid #113f5f;cursor: pointer;" onclick="changeTab('home')">_Home</li>
+                <li id="about-menu" class="h-full lg:w-40 flex flex-row justify-center items-center text sm:text-2xl lg:text-sm" style="border-right:1px solid #113f5f;cursor: pointer;" onclick="changeTab('about')">_About_Me</li>
+                <li id="terminal-menu" class="h-full lg:w-40 flex flex-row justify-center items-center text sm:text-2xl lg:text-sm" style="border-right:1px solid #113f5f;cursor: pointer;" onclick="changeTab('terminal')">_Terminal</li>
+                <li id="contact-menu" class="h-full lg:w-40 flex flex-row justify-center items-center text sm:text-2xl lg:text-sm" style="border-right:1px solid #113f5f;cursor: pointer;" onclick="changeTab('contact')">contact_me</li>
+            </ul>
+            </div>
+        </header>
+        <!-- background-color: #011827; -->
+        <div id="home" class="lg:w-full lg:h-120  lg:flex lg:flex-row lg:items-center lg:justify-center" >
+            <div class="lg:h-90 lg:w-250 lg:flex lg:flex-col" >
+                <div>
+                <p>Hi all, I am</p>
+                <p class="text-[50pt] max-sm:text-[55pt] sm:text-[60pt] md:text-[65pt]" style="margin: 0;padding: 0;line-height: 65px;">PRABHU M S</p>
+                <p style="color: #3399ff;font-size: 15pt;"> > Software Developer </p>
+                </div>
+
+                <div class="h-[100%] max-sm:w-120 sm:w-150 md:w-180" >
+                    <p style="color: #cccccc;">// email</p>
+                    <div class="flex flex-row gap-x-4 lg:flex lg:flex-row lg:gap-x-4">
+                        <p class="max-sm:text-[13pt] sm:text-[]" style="color: #00bfff;">const</p>
+                        <p  style="color: #6ec07c;">email</p>
+                        <p>=</p>
+                        <p   style="color: #e67e22;">"msprabhuraj15@gmail.com";</p>
+                    </div>
+                      <p style="color: #cccccc;">// mobile</p>
+                     <div class="lg:flex lg:flex-row lg:gap-x-4 ">
+                        <p  style="color: #00bfff;">const</p>
+                        <p  style="color: #6ec07c;">mobile</p>
+                        <p>=</p>
+                        <p  style="color: #ffffff">+91 63829 83292;</p>
+                    </div>
+                     <p style="color: #cccccc;">// github link</p>
+                     <div class="lg:flex lg:flex-row lg:gap-x-4 ">
+                        <p  style="color: #00bfff;">const</p>
+                        <p  style="color: #6ec07c;">github</p>
+                        <p>=</p>
+                        <a  style="color: #e67e22;" href="https://github.com/Prabhu-1409" class="active-link" target="_blank" >"https://github.com/Prabhu-1409";</a>
+                    </div>
+                     <p style="color: #cccccc;">// linkedin link</p>
+                     <div class="lg:flex lg:flex-row lg:gap-x-4">
+                        <p  style="color: #00bfff;">const</p>
+                        <p  style="color: #6ec07c;">linkedin</p>
+                        <p>=</p>
+                        <a  style="color: #e67e22;" href="https://www.linkedin.com/in/prabhu-sundhar" class="active-link" target="_blank">"https://www.linkedin.com/in/prabhu-sundhar";</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- requirements change start -->
+        <!-- <div id="about" class="lg:w-full lg:h-120  lg:flex lg:flex-row lg:items-center lg:justify-center"> -->
+           <!-- <div class="lg:h-full lg:w-20 lg:flex lg:flex-col lg:gap-y-10 items-center" style="border-right:1px solid #113f5f">
+                <div class="lg:h-50 lg:w-20 lg:flex lg:flex-col lg:gap-y-8 items-center justify-center">
+                <img id="terminal" style="height: 25px" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAABfElEQVR4nO2YTUoDQRCF+wDeQRF/EUUEQY2CG5eC14sHmHqvmFvoNYQE1OBPoohuRIg0mWAQJJAZp9JDPajdMNRXr6qr6RBcrv+Rqi4AuCQ5IDlMLAYA2pEhFBDDlANAO4L0GwDSD9ZJVBXBOgEHYVMdcc2b2JTW4hwk4SB0R2jeQvQZoX216Y5wehVU9UxElgDcWLvBMnsEwEVcqHmeLwLopgzyISKnEzCdJEE4incROSlgVgHcpwoyBPAKYD/CqOo6gF6SIBzBvADYizBZlu0AeE4ShCOYxyzLtgpndut+1AgV/uwpAkQQEVkDcJscCIAHVd0uhn6D5F2dEKxo2HvjlhKRTauTK5SE6KrqynguYntZQLDkQuzkeb4cIeKJZXFSsQKQz7jNC4iDuEt+fyMiR7O8IQBo1QYC4EtVDwGcA3j745vWLCCqelxra81bBOsEHITuCM3bhz4jtK803RHaV5fuCO0r6o7w54pybV3NsgHgapYLqssVpusbe1van8QURiIAAAAASUVORK5CYII=" alt="console">
+                <img id="about" style="height: 25px" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAADNUlEQVR4nO2aO2gUYRDH1zeCWCiC4gMUC1+FhSCKFiLamC4IgqDYGAWTwsIUFheCD7C0kJwiPk72+8+weyJCKiGJFopEFEV8oVws9CKo4COIBlfm8mkul7vL7d5+t7vBgeG2OHbm983M95hvLeu/jAozz2TmTcx8FMBlIrpNRG+J6BOAX6L6OQegF8BFImqzbXtDT0/PdCtq5wE0Y0S+EpEXRAF8BnBVKdXEzNMaCTCPiDoAvA/qfBWoHIBjzDzHGEB3d/csImqXEQwboIzmmflw6BGybXsjgKcNAPBK9J5SanUoELqAhyOA8HS6DQHYGxhAZhMAl6ICoPF6yvO8Kb4g0un0DCJyYuC8V6JdNcPIH4noWgyc9iqk2omaQJj5eNTOUnWQ3xPWjFJqc5SFTbXrN2ZeWSkSswG8Cnn0BgH0ax0M+d29ZetFVlQDI3fo7/vl2UCaNY+ByGQyc2VTZ8BQS1HEDxp4//NUKjW1OK2OGIiGJ9uMooi3GLKx6x8IET0xYaSkRj4YsnGjAOE4zgoTBhqlAH4UdssAWqN2pl5VSjVJWl2J2pEQtEMi0m/QQJekriiAToN2XIlI3uhIGZx+aVTvS0SGJgHIC4nIz6SDABiwTKzoEYA8ltR6mXQQIuqTiNxMOgiAtETk5CQAaZXD1Pakg9i2vbbQeAPwJakgAHLFh6p0gkE6i88j6+VQnzQQAMNKqaWlR91s0kCI6MIYCG1ojYFV3hgIgO/MvHgciI5KKmRjA1J/ugYfhDxIbdYErdK7BlIgbL01pulQTph5ob42i9pZr0KU3zDzgqoQRSm2LuyGWkiadxxnleVHZLUE8DFGkXgX6NLHdd1Fhg9dfiAeMvNyK4gAOBeTzvt56UsHhdhtaKX3A/FaKbXTCirMvEPa9hFC5GWNkHv8wBAA9kjnLooUkvULwD7ZjQcGkMVFDlj1ppOfSyI9vV/Xo7/MCulTjGydAHfkOkxGU8922wAc0O3YdlHd8d+vlNpacY9UjwA4U8fnFqcLp7M4CBH1+XD+GRGdZeYtvu+8TYsauQAl2RaXOC1F/0i+3JGUcF13iZUUyWaz86XhLL8T7i5jJn8AyJSnULWUapkAAAAASUVORK5CYII=" alt="about">
+                <img id="controller" style="height: 25px" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAD7ElEQVR4nO1aS4hcRRQtkxjFX/CvGFFIRF0pRBcG3ejGuBDBDwiCi2AWWQR0FNGFrRKCCnE/JDAwY3edc3hvGIakRUTbv0QNCSQxUZSgMfghqJA4IWbGljvWxOeku9976Tfd/cADd/Wq7r2n696qW7fauf/Re5B8n+TnrsyoVqsXk2wCOOLKDO/9GiNC8iNXVkxOTp4H4AsjImmdKyPiOF4O4MOwGrvr9fo5rkyQdDmAVwAcDbnxrff+WlcWSFoJ4HWSx8IqmMiS3Q06JC0G8ADJtwD8lSDwtvf+LjfoGBkZOZfkBgubOecBHAUwDOAWVwaQfJzk9wkCBwCsHxsbu8iVAZKuAvBmgsA+ko9WKpVFriyQdCPJg3MnNMnHSkUgcR78GFbiU1sZVzY0Go0lAHYEEu/aSe3KCElrA4mD4+Pjl7oyolKpLALwXSDyiCsrJN0ZSHzTbDbPcgNUStdJ/gpgCsAhktsBDLVLXpKvhl3qtTZb8ZDpNF0Apky36ZR0b+EE7JAiGSdKh9MEwAmSW6xWSs4FsC18fzBBYKWNJflnJ50kNTExcWEhJOI4vhrA3hSDSZkhGZnj3vvr7cQO94j7LUfCDzKTQ9+eWq12ZVckbIcBsD+H0QURAPskXXJGJIaHh88m2eg3Cf5L5h3zKTcRAC/123nOE0kv5CIh6dYMidiPVTkpaVWekNrZb6fZXnZLWpolpIYGwNlmijzZkcTo6Oj5AH7uY+hsk3SNVcrh4G039qeOhSfJZ9OMzRtfKJE4jpfP6baOSaexkp5pScJO0HDZKQURAL9IuuA0ItbBy2JsIYmQrBsZI5G8DndYlbWtwurjLM53CMvCcwLpOfPBf5yIouiGef2knhBJC6U45bv57L1fccoJABuzhtMgEeE/ZF5OEtmV1Xi3zufMiXqGnNk564ykZQCm+0Qkb040W8yZnm3qAbgvj7FB2X6ZkNnbpLXui3ao10RIbnJZ9useSj3POZKQ7RYeXw0AgW7lS1uR3wbAka4E9tIbuh9FKz5J8g1Jd1er1ctMvPf3AKiGb0XbO2GhdbxgpZ9EUXRTu4PTe3+zNbELtjllRA4XpHAGQMWe0dKqABtD8sWcbaFmByKHCtm1LEatC5lGoMXqrMlydWDGXevpLknsiKLoOneGsLkkP+vGB0lPOevihZ5rXgLTADZnagSkwP4EYE/SyFEqJfz4I47jK2YVkXw+5+RdtVrtNlcwANyep4ANvjx3SoG1+wFszTDpa5JP2AuUWyA0Go0ldlsNttKIbGn5VAHgYQDvAfg9PBv8YE9lVo9JuqOX7xtmy3u/OtSC1ro9HHyyA7wh6aHkhL8BSiTjsaeY+98AAAAASUVORK5CYII=" alt="controller">
+                </div>
+           </div> -->
+           <!-- <div class="lg:h-full lg:w-full"> -->
+                <!-- terminal start -->
+                <!-- <div id="terminal-panel" class="lg:w-full lg:h-120 lg:flex lg:flex-col" style="background-color: black;overflow-y: scroll;">
+                </div> -->
+                <!-- terminal end -->
+                
+                <!-- about me start -->
+                <!-- <div id="about-"> -->
+
+                <!-- </div> -->
+                 <!-- about me end -->
+           <!-- </div> -->
+        <!-- </div> -->
+         <!-- requirements change end -->
+
+         <!-- terminal start -->
+         <div id="terminal-panel" class="lg:w-full lg:h-120 lg:flex lg:flex-col" style="background-color: black;overflow-y: scroll;">
+         </div>
+         <!-- terminal end -->
+
+         <!-- experience start -->
+        <!-- <div id="experience" class="lg:w-full lg:h-120 lg:flex lg:flex-col" >
+            <div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1">
+                        <p style="color:#0000FF;">[Software Developer] July 15th 2024 - Present</p>
+                        <p>Winspire Tech Private Limited</p>
+                        <p>Bangalore, Karnataka</p>
+                        <ul class="lg:w-200" style="list-style:disc;translate: 12px 0 0 ;">
+                            <li>Led the development of an Applicant Tracking System, working on both frontend (React.js) and backend
+(Node.js). Utilized Docker for containerization and implemented GitHub CI/CD pipelines for streamlined
+deployments.</li>
+<li>Created APIs for a mobile application using Laravel, enabling seamless integration and functionality across
+platforms.</li>
+<li>Developed a Supply Chain Management mobile application using React Native, delivering a user-friendly and
+efficient solution for managing logistics.</li>
+<li>Built a Matrimony application in React Native, focusing on user preferences and profile management for enhanced customer satisfaction.</li>
+<li>Designed and developed a website for an E-Vehicle platform, implementing React.js and other modern tools to
+ensure an engaging and responsive user experience.</li>
+</ul>
+                    </div>
+                </div>
+         </div>          -->
+         <!-- experience end -->
+
+         <div id="fun" style="border-top-left-radius: 30px;border-bottom-left-radius: 30px;" class="absolute lg:w-100 lg:h-15 lg:top-20 lg:right-0 lg:bg-green-600 lg:flex lg:flex-row lg:items-center fun">
+            <p class="lg:px-10">I hope You will like my portfolio</p>
+         </div>
+          <div id="about_me" class="lg:w-full lg:h-120 lg:flex lg:flex-row" style="width: 100%;">
+                <div class="lg:w-55 lg:h-full lg:flex lg:flex-col" style="border:1px solid #113f5f;width: 15%;min-width: 15%;max-width: 15%;">
+                    <div class="lg:w-full lg:h-10  lg:flex lg:flex-row items-center justify-start" style="border:1px solid #113f5f">
+                        <p class="lg:pl-2">PORTFOLIO</p>
+                    </div>
+                    <div class="lg:w-full lg:h-full lg:mt-3 lg:flex lg:flex-col lg:gap-y-1.5">
+                        <!-- <div class="lg:w-full lg:h-7  lg:flex lg:flex-row lg:items-center lg:gap-x-4"> -->
+                            <p id="side-experience" onclick="handleSet(event,'side-experience')" class="lg:pl-2 lg:flex lg:flex-row lg:items-center side-active" style="cursor: pointer;"><img src="./file.png" style="width: 18px"/>experience.json</p>
+                            <p id="side-education" onclick="handleSet(event,'side-education')" class="lg:pl-2 lg:flex lg:flex-row lg:items-center side-active" style="cursor: pointer;"><img src="./file.png" style="width: 18px;"/>education.json</p>
+                            <p id="side-skills" onclick="handleSet(event,'side-skills')" class="lg:pl-2 lg:flex lg:flex-row lg:items-center side-active" style="cursor: pointer;"><img src="./file.png" style="width: 18px;"/>skills.json</p>
+                            <p id="side-projects" onclick="handleSet(event,'side-projects')" class="lg:pl-2 lg:flex lg:flex-row lg:items-center side-active" style="cursor: pointer;"><img src="./file.png" style="width: 18px;"/>projects.json</p>
+                        <!-- </div> -->
+                    </div>
+                </div>
+                <div class="lg:w-full lg:h-full lg:flex lg:flex-col" style="border:1px solid #113f5f;width: 85%;">
+                     <div id="top-bar" class="lg:h-10 lg:flex lg:flex-row items-center justify-start hide-scrollbar"  style="border:1px solid #113f5f;overflow-x:auto;max-width: 100%;min-width: 100%">
+                        <!-- <div class="lg:w-40 lg:h-full lg:flex lg:flex-row justify-around items-center" style="border-right:1px solid #113f5f;">
+                            <p>experience</p>
+                            <p>x</p>
+                        </div>
+                        <div class="lg:w-40 lg:h-full lg:flex lg:flex-row justify-around items-center" style="border-right:1px solid #113f5f;">
+                            <p>education</p>
+                            <p>x</p>
+                        </div> -->
+                    </div>
+                    <div class="lg:w-full lg:h-full lg:flex lg:flex-row lg:gap-x-3" style="overflow-y: scroll;">
+                        <!-- <div id="number" class="lg:w-10 lg:h-full lg:mt-3 lg:flex lg:flex-col items-center">
+                            number
+                        </div> -->
+                     <div id="editor" class="lg:flex lg:flex-col  lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px;'>
+                     </div>
+                    </div>
+                </div>
+         </div>
+    </div>
+        <script>
+            const percent = [{width:10,timer:0},{width:23,timer:27},{width:76,timer:45},{width:101,timer:50},{width:137,timer:67},{width:151,timer:78},{width:185,timer:85},{width:195,timer:97},{width:200,timer:100}]
+            // const increment = document.getElementById('increment')
+            // function renderAnimation(){
+            //     for(let i=0;i<=percent.length-1;i++){
+            //         const decimal = percent[i].timer / 100
+            //         const milli = decimal*3000
+            //         setTimeout(()=>{
+            //             increment.innerHTML = `<p style="color:white;">${Math.trunc(percent[i].width/2)}%</p>`
+            //         },[milli])
+            //     }
+            // }
+            // renderAnimation()
+            var obj = {
+                inputData:'',
+                outputData:'',
+                readonly:false
+            }
+
+            let arrUsedCommands = []
+            let arr = [obj]
+              let terminalPanel = document.getElementById('terminal-panel')
+              function rerender(){
+                 terminalPanel.innerHTML = arr.map((ele,i)=>{
+                    if(i===arr.length-1){
+                         return (
+                    `<div class="lg:flex lg:flex-row lg:gap-x-2" style="translate: 10px 10px 0;">
+                    <p style="color: #33ff33;">prabhu@root</p>
+                    <p>-</p>
+                    <p style="color: #0000FF;">$</p>
+                    <input  class="w-250 input" id="input-${i}"  value="${ele.inputData}" onkeydown="handleKeyDown(event,${i})" type="text" style="outline: none;border: none;"/>
+                    </div>
+                    <p style="translate: 10px 10px 0;" id="output-${i}">${ele.outputData}</p>`
+                )
+                    }else{
+                         return (
+                    `<div class="lg:flex lg:flex-row lg:gap-x-2" style="translate: 10px 10px 0;">
+                    <p style="color: #33ff33;">prabhu@root</p>
+                    <p>-</p>
+                    <p style="color: #0000FF;">$</p>
+                    <input disabled class="w-250 input" id="input-${i}"  value="${ele.inputData}" onkeydown="handleKeyDown(event,${i})" type="text" style="outline: none;border: none;"/>
+                    </div>
+                    <p style="translate: 10px 10px 0;" id="output-${i}">${ele.outputData}</p>`
+                )
+                    }
+             }).join('')
+              }
+        var isVisible = false;
+        let hamburger = document.getElementById('hamburgermenu')
+        function setVisible(){
+             isVisible = !isVisible;
+             if(isVisible){
+                hamburger.style.display = "block";
+             }else{
+                hamburger.style.display = "none";
+             }
+        }
+        let sideButton1 = document.getElementById('side-experience')
+        let sideButton2 = document.getElementById('side-education')
+        let sideButton3 = document.getElementById('side-skills')
+        let editor = document.getElementById('editor')
+        let header = document.getElementById('header')
+        let home = document.getElementById('home')
+        let home_menu = document.getElementById('home-menu')
+        let about = document.getElementById('about_me')
+        let about_menu = document.getElementById('about-menu')
+        let input = document.getElementById('input')
+        let output = document.getElementById('output')
+        let number = document.getElementById('number') 
+        let topBar = document.getElementById('top-bar')
+        let terminalTab = document.getElementById('terminal-panel')
+        let terminal_menu = document.getElementById('terminal-menu')
+        let fun = document.getElementById('fun')
+        fun.addEventListener("animationend",(e)=>{
+            fun.style.display = 'none';
+        })
+        let Selected = 0;
+        let resultantTop = []
+        
+        let editorContent = [
+            {
+                name:'side-experience',
+                title:'experience',
+                data:` <div class="lg:flex lg:flex-col lg:gap-y-1">
+                    <span>
+                      <span style="color: #D4D4D4;" class="lg:ml-2">{</span>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">position</p><span>:</span><span style="color: #569CD6;">"Software Developer",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">startDate</p><span>:</span><span style="color: #569CD6;">"2024-07-15",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">endDate</p><span>:</span><span style="color: #569CD6;">"Present",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">company</p><span>:</span><span style="color: #569CD6;">"Winspire Tech Private Limited",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">location</p><span>:</span><span style="color: #569CD6;">"Bangalore, Karnataka",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;<p style="color: #A31515;">responsibilities</p><span>:</span>
+  <ul class="lg:w-200 lg:flex lg:flex-col lg:gap-y-4">
+    <li>[</li>
+    <li style="color: #569CD6;">"--> Led the development of an Applicant Tracking System, working on both frontend (React.js) and backend (Node.js). 
+    Utilized Docker for containerization and implemented GitHub CI/CD pipelines for streamlined deployments.",</li>
+    <li>
+    <li style="color: #569CD6;">"--> Created APIs for a mobile application using Laravel, enabling seamless integration and functionality across platforms.",</li>
+    <li style="color: #569CD6;">"--> Developed a Supply Chain Management mobile application using React Native, delivering a user-friendly and efficient solution for managing logistics.",</li>
+    <li style="color: #569CD6;">"--> Built a Matrimony application in React Native, focusing on user preferences and profile management for enhanced customer satisfaction.",</li>
+    <li style="color: #569CD6;">"--> Designed and developed a website for an E-Vehicle platform, implementing React.js and other modern tools to ensure an engaging and responsive user experience."</li>
+    <li>]</li>
+    </ul>
+</div>
+ <span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+
+                    </span>
+                    </div>`
+            },
+            {
+                name:'side-education',
+                title:'education',
+                data:`<div class="lg:flex lg:flex-col lg:gap-y-1">
+                    <span>
+                      <span style="color: #D4D4D4;" class="lg:ml-2">{</span>    
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">education</p><span>:</span><span>[</span>
+</div>
+   &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">level</p><span>:</span><span style="color: #569CD6;">"UG",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">degree</p><span>:</span><span style="color: #569CD6;">"Bachelor Of Engineering",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">field</p><span>:</span><span style="color: #569CD6;">"Computer Science and Engineering",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">year</p><span>:</span><span style="color: #569CD6;">"2020 - 2024",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">institution</p><span>:</span><span style="color: #569CD6;">"Adhiyamaan College of Engineering",</span>
+</div>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span>
+ </br>   
+  &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">level</p><span>:</span><span style="color: #569CD6;">"High School",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">year</p><span>:</span><span style="color: #569CD6;">"2018 - 2020",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">institution</p><span>:</span><span style="color: #569CD6;">"Wisdom Matriculation Higher Secondary School",</span>
+</div>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span>   
+ </br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">level</p><span>:</span><span style="color: #569CD6;">"Secondary Schooling",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">year</p><span>:</span><span style="color: #569CD6;">"2017 - 2018",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+   &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; <p style="color: #A31515;">institution</p><span>:</span><span style="color: #569CD6;">"Wisdom Matriculation Higher Secondary School",</span>
+</div>
+  &nbsp;&nbsp;  &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">}</span>   
+</br>
+&nbsp;&nbsp;  &nbsp;&nbsp; <span>]</span>
+</br>
+ <span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+
+                    </span>
+                    </div>`
+            },
+            {
+                name:'side-skills',
+                title:'skills',
+                data:` <div class="lg:flex lg:flex-col lg:gap-y-1">
+                    <span>
+                      <span style="color: #D4D4D4;" class="lg:ml-2">{</span>    
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">skills</p><span>:</span><span>{</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Programming Languages</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Java"</span>
+  <span style="color: #569CD6;">"C"</span>
+  <span style="color: #569CD6;">"React.js"</span>
+  <span style="color: #569CD6;">"React Native"</span>
+ <span style="color: #569CD6;">"Flutter"</span>
+  <span style="color: #569CD6;">"Laravel"</span>
+  <span style="color: #569CD6;">"Redux Toolkit"</span>
+  <span style="color: #569CD6;">"RTK Query"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Cloud Services</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"AWS EC2"</span>
+  <span style="color: #569CD6;">"SES"</span>
+  <span style="color: #569CD6;">"Pinpoint"</span>
+  <span style="color: #569CD6;">"NGINX (Reverse Proxy)"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">DevOps</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Docker"</span>
+  <span style="color: #569CD6;">"GitHub CI/CD Pipeline"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+  <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Database</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"MySQL"</span>
+  <span style="color: #569CD6;">"MongoDB"</span>
+   <span style="color: #569CD6;">"Firebase"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+  <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Version Control</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Git"</span>
+  <span style="color: #569CD6;">"GitHub"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+   <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Core Competencies</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Data Structures and Algorithms"</span>
+  <span style="color: #569CD6;">"Automation Testing (Detox)"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+   <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Generative AI</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"Stable Diffusion"</span>
+  <span style="color: #569CD6;">"Conditional Generative Adversarial Network (cGAN)"</span>
+</div>
+  &nbsp;&nbsp;&nbsp;<span>],</span>
+   <div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; <p style="color: #A31515;">Object Detection Model</p><span>:</span><span>[</span>
+</div>
+<div class="lg:flex lg:flex-col lg:ml-20">
+  <span style="color: #569CD6;">"You Only Look Once v5 (YOLOv5)"</span>
+</div>
+  &nbsp;&nbsp;<span>],</span>
+</br>
+ &nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+ </br>
+ <span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+                    </span>
+                    </div>`
+            },
+            {
+                name:'side-projects',
+                title:'projects',
+                data:`  <div class="lg:flex lg:flex-col lg:gap-y-1">
+                    <span>
+                      <span style="color: #D4D4D4;" class="lg:ml-2">{</span>    
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp; <p style="color: #A31515;">projects</p><span>:</span><span>[</span>
+</div>
+   &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Applicant Tracking System",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Led the development of an Applicant Tracking System, working on both frontend (React.js) and backend (Node.js). Utilized Docker for containerization and implemented GitHub CI/CD pipelines for streamlined deployments.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span>
+ </br>   
+ 
+   &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Logiglo",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Developed a Supply Chain Management mobile application using React Native, delivering a user-friendly and efficient solution for managing logistics.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"ESK Matrimony",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span>[</span>
+</div>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569CD6">"Created APIs for a mobile application using Laravel, enabling seamless integration and functionality across platforms.",</span>
+</br>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569CD6;">"Built a Matrimony application in React Native, focusing on user preferences and profile management for enhanced customer satisfaction.",</span>
+</br>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<span>]</span>
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span>
+
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Edible and Poisonous Mushroom Classification using Machine Learning",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a web application using Flask to classify mushrooms. It contains feature-based classification and image-based classification.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"E-Commerce application in MERN stack",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built an E-Commerce web application using MongoDB, Express.js, React.js, and Node.js along with JWT authentication, bcrypt hashing, cookies, and session management.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Edible and Poisonous Mushroom Classification using Machine Learning",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a web application using Flask to classify mushrooms. It contains feature-based classification and image-based classification.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Printed Circuit Board and Wood Defect Detection using YOLOv5",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a project that detects defects in printed circuit boards and analyzes PCB components. Also identifies defects in wood using YOLOv5.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+&nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Edible and Poisonous Mushroom Classification using Machine Learning",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a web application using Flask to classify mushrooms. It contains feature-based classification and image-based classification.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Game Database Website",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a project listing games with descriptions and system requirements using Node.js, React.js, and Express.js. Integrated with an API from RapidAPI.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+&nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">{</span>   
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;<p style="color: #A31515;">title</p><span>:</span><span style="color: #569CD6;">"Movies and TV Shows Mobile Application",</span>
+</div>
+<div class="lg:flex lg:flex-row lg:gap-x-2">
+  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<p style="color: #A31515;">description</p><span>:</span><span style="color: #569CD6;width: 60%;">"Built a mobile app providing information about movies and TV shows using React Native and Node.js as the backend server.",</span>
+</div>
+
+ &nbsp;&nbsp; &nbsp;&nbsp;<span style="color: #D4D4D4;" class="lg:ml-2">},</span> 
+</br>
+&nbsp;&nbsp; &nbsp;&nbsp;<span>]</span>
+</br>
+ <span style="color: #D4D4D4;" class="lg:ml-2">}</span>
+
+                    </span>
+                    </div>`
+            }
+        ]
+        function handleSet(event,str){
+            event.preventDefault();
+            const found = editorContent.find((ele,i)=>ele?.name===str)
+            resultantTop.unshift(found)
+            renderTopBar()
+        }
+        
+        function handleSelect(event,ind){
+            event.preventDefault();
+            Selected = ind;
+            renderTopBar()
+        }
+
+        function getRandomIntInclusive(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+         function handleRemove(event,ind){
+            event.preventDefault();
+            resultantTop.splice(ind,1)
+            Selected = getRandomIntInclusive(0,(resultantTop.length-1)) || 0
+            renderTopBar()
+        }
+        function renderTopBar(){
+            const res = resultantTop.map((ele,i)=>{
+                if(Selected===i){
+                     return `<div class="lg:w-40 lg:h-full lg:flex lg:flex-row justify-around items-center" onclick="handleSelect(event,${i})" style="border-right:1px solid #113f5f;background-color:#1E1E1E;min-width: 15%;max-width:15%;cursor:pointer;">
+                            <p style="color:#58A6FF;">${ele?.title}</p>
+                            <p onclick="handleRemove(event,${i})">x</p>
+                        </div>`
+                }else{
+                     return `<div class="lg:w-40 lg:h-full lg:flex lg:flex-row justify-around items-center" onclick="handleSelect(event,${i})" style="border-right:1px solid #113f5f;min-width: 15%;max-width:15%;cursor:pointer;">
+                            <p>${ele?.title}</p>
+                            <p onclick="handleRemove(event,${i})">x</p>
+                        </div>`
+                }
+            }).join('')
+            const resEditor = resultantTop.map((ele,i)=>{
+                if(Selected===i) return ele.data
+            }).join('')
+            topBar.innerHTML = res
+            editor.innerHTML = resEditor
+            if(resultantTop.length>0){
+                topBar.style.display = 'flex';
+            }else{
+                 topBar.style.display = 'none';
+            }
+        }
+        renderTopBar()
+
+      
+        // function renderNumber(){
+        //     const arrNum = new Array(100)
+        //     let str = ""
+        //     for(let i=0;i<=100;i++){
+        //         str += `<p style="padding-bottom: 2px;">${i+1}</p>`
+        //     }
+            
+        //     number.innerHTML = `${str}`
+        //     // <p>2</p>`
+        // }
+       // renderNumber()
+        const tabs = [
+            {
+                page:'home',
+                element:home,
+                header:home_menu
+            },
+            {
+                page:'about',
+                element:about,
+                header:about_menu
+            },
+            {
+                page:'terminal',
+                element:terminalTab,
+                header:terminal_menu
+            }
+        ]
+        window.addEventListener("DOMContentLoaded",()=>{
+            changeTab('home')
+        })
+        function changeTab(str){
+            for(let i of tabs){
+                if(i.page===str){
+                    i.element.style.display = 'flex'
+                    i.header.classList.add('active')
+                }else{
+                      i.header.classList.remove('active')
+                      i.element.style.display = 'none'
+                }
+            }
+        }
+        const commands = [
+            {
+                command:'ls',
+                text:'/home',
+            },
+            {
+                command:'education',
+                text:` <div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1">
+                        <p style="color:#0000FF;">[UG]</p>
+                        <p>Bachelor Of Engineering (Computer Science and Engineering) 2020 - 2024</p>
+                        <p>Adhiyamaan College of Engineering</p>
+                    </div>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1">
+                        <p style="color:#0000FF;">[High School]</p>
+                        <p>Wisdom Matriculation Higher Secondary School 2018 - 2020</p>
+                    </div>
+                      <div class="lg:flex lg:flex-col lg:gap-y-1">
+                        <p style="color:#0000FF;">[Secondary Schooling]</p>
+                        <p>Wisdom Matriculation Higher Secondary School 2017 - 2018</p>
+                    </div>
+                </div>`,
+                index:3,
+                desc:'gives details about education'
+            },
+            {
+                 command:'experience',
+                 text:`  <div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1">
+                        <p style="color:#0000FF;">[Software Developer] July 15th 2024 - Present</p>
+                        <p>Winspire Tech Private Limited</p>
+                        <p>Bangalore, Karnataka</p>
+                        <ul class="lg:w-200" style="list-style:disc;translate: 12px 0 0 ;">
+                            <li>Led the development of an Applicant Tracking System, working on both frontend (React.js) and backend
+(Node.js). Utilized Docker for containerization and implemented GitHub CI/CD pipelines for streamlined
+deployments.</li>
+<li>Created APIs for a mobile application using Laravel, enabling seamless integration and functionality across
+platforms.</li>
+<li>Developed a Supply Chain Management mobile application using React Native, delivering a user-friendly and
+efficient solution for managing logistics.</li>
+<li>Built a Matrimony application in React Native, focusing on user preferences and profile management for enhanced customer satisfaction.</li>
+<li>Designed and developed a website for an E-Vehicle platform, implementing React.js and other modern tools to
+ensure an engaging and responsive user experience.</li>
+</ul>
+                    </div>
+                </div>`,
+                index:1,
+                  desc:'gives details about experience'
+            },
+            {
+              command:'skills',
+              text:`  <div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1" style='translate:10px 10px 0;'>
+                        <p style="color:#0000FF;">[Skills]</p>
+                        <div>
+                            <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[Programming Languages]</p>
+                                <p class="lg:w-150">
+                                     Java, C, Python (for Machine Learning and Deep Learning).
+Frameworks and Libraries React.js, React Native, Flutter, Laravel, Redux toolkit, RTK Query
+HTML, CSS, Bootstrap, Tailwind CSS.
+                                </p>
+                            </div>
+                             <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[Backend Development]</p>
+                                <p class="lg:w-150">
+                                    Node.js, Express.js, Spring Boot.
+                                </p>
+                            </div>
+                             <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[Cloud Services]</p>
+                                <p class="lg:w-150">
+                                   AWS EC2, SES, Pinpoint, NGINX (Reverse Proxy).
+                                </p>
+                            </div>
+                               <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[DevOps]</p>
+                                <p class="lg:w-150">
+                                   Docker, GitHub CI/CD Pipeline.
+                                </p>
+                            </div>
+                              <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[Database]</p>
+                                <p class="lg:w-150">
+                                   Database MySQL, MongoDB, Firebase.
+                                </p>
+                            </div>
+                               <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[Version Control]</p>
+                                <p class="lg:w-150">
+                                   Git, Github.
+                                </p>
+                            </div>
+                               <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[Core Competencies]</p>
+                                <p class="lg:w-150">
+                                  Core Competencies Data Structures and Algorithms.
+Automation Testing Detox.
+                                </p>
+                            </div>
+                              <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[Generative AI]</p>
+                                <p class="lg:w-150">
+                                    Stable Diffusion, Conditional Generative Adversarial Network (cGAN)
+                                </p>
+                            </div>
+                                <div class="lg:flex lg:flex-row lg:gap-x-2">
+                                <p class="lg:w-57" style="color:#0000FF">[Object Detection Model]</p>
+                                <p class="lg:w-150">
+                                    You Only Look Once v5 (YOLOv5)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>`,
+                index:2,
+                  desc:'gives details about skills'
+            },
+            {
+                command:'projects',
+                text:`    <div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1" style='translate:10px 10px 0;'>
+                        <p style="color:#0000FF;">[Projects]</p>
+                        <div>
+                            <div class="lg:flex lg:flex-row lg:gap-x-2" style="padding-bottom: 14px;">
+                                <p class="lg:w-57" style="color:#0000FF">[Applicant Tracking System]</p>
+                                <p class="lg:w-150">
+                                   Led the development of an Applicant Tracking System, working on both frontend (React.js) and backend
+(Node.js). Utilized Docker for containerization and implemented GitHub CI/CD pipelines for streamlined
+deployments.
+                                </p>
+                            </div>
+                               <div class="lg:flex lg:flex-row lg:gap-x-2" style="padding-bottom: 14px;">
+                                <p class="lg:w-57" style="color:#0000FF">[Logiglo]</p>
+                                <p class="lg:w-150">
+                                    Developed a Supply Chain Management mobile application using React Native, delivering a user-friendly and
+efficient solution for managing logistics.
+                                </p>
+                            </div>
+                              <div class="lg:flex lg:flex-row lg:gap-x-2" style="padding-bottom: 14px;">
+                                <p class="lg:w-57" style="color:#0000FF">[ESK Matrimony]</p>
+                                   <ul class="lg:w-150" style="list-style: disc;translate: 14px 0 0;">
+                                    <li>Created APIs for a mobile application using Laravel, enabling seamless integration and functionality across
+platforms.
+</li>
+<li>Built a Matrimony application in React Native, focusing on user preferences and profile management for enhanced customer satisfaction</li>
+                                   </ul>
+                            </div>
+                            <div class="lg:flex lg:flex-row lg:gap-x-2" style="padding-bottom: 14px;">
+                                <p class="lg:w-57" style="color:#0000FF">[Edible and Poisonous Mushroom Classification using Machine Learning]</p>
+                                <p class="lg:w-150">
+                                   Built a web application using
+flask to classify mushroom and it contains feature based classification and image based classification.
+                                </p>
+                            </div>
+                             <div class="lg:flex lg:flex-row lg:gap-x-2" style="padding-bottom: 14px;">
+                                <p class="lg:w-57" style="color:#0000FF">[E-Commerece application in MERN stack]</p>
+                                <p class="lg:w-150">
+                                    Built an E-Commerece web application using MongoDB, Expressjs,
+Reactjs and Nodejs along with JWT (json web token) and bcrypt (SHA-256) Authentication, Cookies and Session
+Management.
+                                </p>
+                            </div>
+                             <div class="lg:flex lg:flex-row lg:gap-x-2" style="padding-bottom: 14px;">
+                                <p class="lg:w-57" style="color:#0000FF">[Printed circuit board and Wood Defect Detection using YOLOv5]</p>
+                                <p class="lg:w-150">
+                                  Built a project that detect the defect
+in Printed Circuit board in production line and it Analysis the PCB Components and it also identifies the defect in
+wood.
+                                </p>
+                            </div>
+                               <div class="lg:flex lg:flex-row lg:gap-x-2" style="padding-bottom: 14px;">
+                                <p class="lg:w-57" style="color:#0000FF">[Game Database Website]</p>
+                                <p class="lg:w-150">
+                                  Built a project which contains list of games along with its description and its system
+requirements. This system built based on the API provided by RapidAPI and it built using Nodejs, Reactjs, Expressjs.
+
+                                </p>
+                            </div>
+                              <div class="lg:flex lg:flex-row lg:gap-x-2" style="padding-bottom: 14px;">
+                                <p class="lg:w-57" style="color:#0000FF">[Movies and TV Shows Mobile application.]</p>
+                                <p class="lg:w-150">
+                                   Built a project which contains information about movies and tv
+shows and it developed in React Native along with Nodejs as server.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>`,
+                index:4,
+                  desc:'gives details about projects'
+            },
+            {
+                command:'certifications',
+                text:`  <div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1" style='translate:10px 10px 0;'>
+                        <p style="color:#0000FF;">[Certifications]</p>
+                        <ul style="list-style: disc;translate: 14px 0  0;" >
+                            <li>Solved 400+ Problems in Leet code using Java.</li>
+                            <li>Certified in AZ-900 in Microsoft learn on December 2022.</li>
+                            <li>Certified in Aws Cloud Practionier in Aws Skill builder on March 2023.</li>
+                            <li>Certified in Nptel exam in Java Programming on October 2022.</li>
+                        </ul>
+                    </div>
+                </div>`,
+                index:5,
+                  desc:'gives details about certifications'
+            },
+            {
+                command:'leadership',
+                text:`<div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1" style='translate:10px 10px 0;'>
+                        <p style="color:#0000FF;">[Leadership]</p>
+                        <div>
+                            Project Lead: Applicant Tracking System.
+                        </div>
+                    </div>
+                </div>`,
+                index:6,
+                  desc:'gives details about leadership'
+            },
+            {
+                command:'summary',
+                text:`
+                <div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1" style='translate:10px 10px 0;'>
+                        <p style="color:#0000FF;">[Summary]</p>
+                        <h3>Prabhu M S</h3>
+                        <p>+91 6382983292</p>
+                        <p>msprabhuraj15@gmail.com</p>
+                        <p>Bengaluru, Karnataka</p>
+                    </div>
+                </div>`,
+                index:0,
+                  desc:'gives details about summary'
+            },
+            {
+                command:'whoami',
+                text:'prabhu',
+                desc:'Gives the name of the User'
+            },
+            {
+                command:'diskclean',
+                text:`<div class="lg:w-60" style="display: flex;flex-direction: row; column-gap: 5px;translate:10px 10px 0;margin-bottom:12px;margin-top:10px;">
+                    <span class="disk-animation" style="width: 100px; height: 20px;background-color: #555753;display: inline-block;"></span>
+                    <p style="color:white;" id="increment"></p>
+                </div>`,
+                desc:'Clean the Disk'
+            }
+        ]
+
+        let keyUp = arrUsedCommands.length-1;
+        let keyDown = 0;
+        // const increment = document.getElementById('increment')
+        // console.log("ewwe",increment)
+            function renderAnimation(index){
+                // const increment = document.getElementById('increment');
+                // console.log(increment)
+               // if (!increment) return; 
+                for(let i=0;i<=percent.length-1;i++){
+                    const decimal = percent[i].timer / 100
+                    const milli = decimal*3000
+                   const prevTime = setTimeout(()=>{
+                        const increment = document.getElementById(`increment${index}`);
+                        console.log("in",increment)
+                        increment.innerHTML = `<p style="color:white;">${Math.trunc(percent[i].width/2)}%</p>`
+                    },[milli])
+                  //  clearTimeout(prevTime)
+                }
+            }
+            
+         function handleKeyDown(event,i){
+            if(event.key==="Enter"){
+                    event.preventDefault()
+                    let val = event.target.value
+                    arrUsedCommands.push(val)
+                    val = val.replaceAll(" ","").toLowerCase()
+                    arr[i].inputData = val
+                    let result = commands.filter((ele,i)=>ele.command===val)
+                    if(result.length>0){
+                        let diskRes = result[0]?.text
+                       let resultantStr = val==='diskclean'? diskRes.replace("increment",`increment${i}`):result[0]?.text
+                       arr[i].outputData = resultantStr
+                    }else if(val==='resume'){
+                        let resumeVal = ""
+                        commands.sort((a,b)=>a.index-b.index).map((ele,i)=>{
+                            if(typeof ele.index==="number"){
+                                const title = ele.command.charAt(0).toUpperCase() + ele.command.substring(1,ele.command.length)
+                                 resumeVal += "\n" + `<p style="color:#CC0000;translate:10px 10px 0;">[${title}]</p>` + "\n"  + ele.text
+                            }
+                        })
+                        arr[i].outputData = resumeVal
+                    }else if(val==='help'){
+                        let resStr = ''
+                        const mappedFields = commands.sort((a,b)=>a.index-b.index).map((ele,i)=>{
+                            if(typeof ele.index==="number"){
+                                resStr += '\n' + `<div class="lg:flex lg:flex-row lg:gap-x-3"><p class="lg:w-40">${ele.command}</p> <span>-</span> <p>${ele.desc}</p></div>`
+                            }
+                        })
+                        const jsx = `<div class="lg:flex lg:flex-col lg:gap-y-5" style='translate:10px 10px 0;margin-bottom:12px'>
+                    <div class="lg:flex lg:flex-col lg:gap-y-1" style='translate:10px 10px 0;'>
+                        <p>help: help [-dms] [pattern...]</p>
+                        <!-- <p style="color:#0000FF;">[Leadership]</p> -->
+                        <div style="margin-left: 20px;">
+                            Display information about builtin commands
+                            
+                            <div class="lg:flex lg:flex-col lg:gap-y-1">
+                                ${resStr}
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+                        arr[i].outputData = jsx
+                    }else{
+                        const guess = commands.filter((ele,i)=>ele.command.toLowerCase().includes(val))?.map((ele,i)=>ele.command).join(',')
+                        arr[i].outputData = guess? `Command Not Found. Did you mean? ${guess}` :'Command Not Found. Type "help" to get Details'
+                    }
+                    arr.push({
+                inputData:'',
+                outputData:'',
+                // readonly:false
+            })
+                    rerender()
+                }
+            const set = new Set()
+            arrUsedCommands = Array.from(arrUsedCommands.map((ele,i)=>ele))
+            if(event.key==="ArrowUp"){
+                event.preventDefault()
+                if(keyUp>=0){
+                    event.target.value = arrUsedCommands[keyUp]
+                    // if(keyUp>0) {
+                        keyUp--;
+                        keyDown--;
+                    // }
+                }
+            }   
+            if(event.key==="ArrowDown"){
+                    event.preventDefault()
+                if(keyDown<=arrUsedCommands.length-1){
+                    event.target.value = arrUsedCommands[keyDown]
+                    keyDown++;
+                    keyUp++;
+                }
+            }
+        }
+        // renderAnimation()
+        rerender()
+        </script>
+</body>
+</html>
+
+   <!-- <div class="lg:w-60" style="display: flex;flex-direction: row; column-gap: 5px;color: red;">
+                    <span class="disk-animation" style="width: 100px; height: 20px;background-color: #555753;display: inline-block;"></span>
+                    <p id="increment"></p>
+                </div> -->
